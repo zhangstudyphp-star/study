@@ -1,0 +1,77 @@
+{
+ "remarks": "美国家宽-Ashburn",
+ "log": {
+  "loglevel": "warning"
+ },
+ "dns": {
+  "servers": [
+   "1.1.1.1",
+   "8.8.8.8"
+  ]
+ },
+ "inbounds": [
+  {
+   "tag": "socks",
+   "port": 10808,
+   "listen": "127.0.0.1",
+   "protocol": "socks",
+   "settings": {
+    "udp": true
+   },
+   "sniffing": {
+    "enabled": true,
+    "destOverride": [
+     "http",
+     "tls"
+    ]
+   }
+  },
+  {
+   "tag": "http",
+   "port": 10809,
+   "listen": "127.0.0.1",
+   "protocol": "http",
+   "settings": {}
+  }
+ ],
+ "outbounds": [
+  {
+   "tag": "proxy",
+   "protocol": "http",
+   "settings": {
+    "servers": [
+     {
+      "address": "06hac1fium4jh7ku1tm8r3pdhj169f458tg4b3qc7sdtdco0du1slq9l4g.by-us-fmt-5-edge-1.bringyour.com",
+      "port": 7125
+     }
+    ]
+   },
+   "streamSettings": {
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "06hac1fium4jh7ku1tm8r3pdhj169f458tg4b3qc7sdtdco0du1slq9l4g.by-us-fmt-5-edge-1.bringyour.com"
+    }
+   }
+  },
+  {
+   "tag": "direct",
+   "protocol": "freedom"
+  },
+  {
+   "tag": "block",
+   "protocol": "blackhole"
+  }
+ ],
+ "routing": {
+  "domainStrategy": "AsIs",
+  "rules": [
+   {
+    "type": "field",
+    "ip": [
+     "geoip:private"
+    ],
+    "outboundTag": "direct"
+   }
+  ]
+ }
+}
