@@ -1,6 +1,6 @@
 [
  {
-  "remarks": "美国家宽-Ashburn",
+  "remarks": "美国家宽-San Tan Valley",
   "log": {
    "loglevel": "warning"
   },
@@ -42,15 +42,15 @@
     "settings": {
      "servers": [
       {
-       "address": "06hac1fium4jh7ku1tm8r3pdhj169f458tg4b3qc7sdtdco0du1slq9l4g.by-us-fmt-5-edge-1.bringyour.com",
-       "port": 7125
+       "address": "06had9gmt0cavtnncdir98ku2267dc74cpd280bj6uurrqqrctvhdr71gk.by-us-fmt-5-edge-0.bringyour.com",
+       "port": 7143
       }
      ]
     },
     "streamSettings": {
      "security": "tls",
      "tlsSettings": {
-      "serverName": "06hac1fium4jh7ku1tm8r3pdhj169f458tg4b3qc7sdtdco0du1slq9l4g.by-us-fmt-5-edge-1.bringyour.com"
+      "serverName": "06had9gmt0cavtnncdir98ku2267dc74cpd280bj6uurrqqrctvhdr71gk.by-us-fmt-5-edge-0.bringyour.com"
      }
     }
    },
