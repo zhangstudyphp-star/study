@@ -91,9 +91,9 @@ const DEGRADE_SLOW_MS = envNum(process.env.DEGRADE_SLOW_MS, 3000);
 const DEGRADE_SLOW_SHARE = envNum(process.env.DEGRADE_SLOW_SHARE, 0.75);
 const DIAL_RACE = envNum(process.env.DIAL_RACE, 1) !== 0;
 const DIAL_RACE_MAX = Math.max(1, envNum(process.env.DIAL_RACE_MAX, 3));
-const DIAL_HEDGE_MS = envNum(process.env.DIAL_HEDGE_MS, 500);
+const DIAL_HEDGE_MS = envNum(process.env.DIAL_HEDGE_MS, 250);
 const WARM_POOL = envNum(process.env.WARM_POOL, 1) !== 0;
-const WARM_POOL_SIZE = Math.max(0, envNum(process.env.WARM_POOL_SIZE, 2));
+const WARM_POOL_SIZE = Math.max(0, envNum(process.env.WARM_POOL_SIZE, 4));
 const WARM_MAX_AGE_MS = envNum(process.env.WARM_MAX_AGE_MS, 60 * 1000);
 const STARTED_AT = Date.now();
 
